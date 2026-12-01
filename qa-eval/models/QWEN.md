@@ -62,9 +62,9 @@ What these verdicts showed:
 
 ## Why it was replaced
 
-- **Lenient at the top**: over the 63 answerer models in `results/`, 13 score
+- **Lenient at the top**: over the 62 answerer models in `results/`, 13 score
   100% on Ceiling in both languages, so the frontier models are not separated
-  (mean Ceiling score 94.9%, against Jev's 87.8%).
+  (mean Ceiling score 95.4%, against Jev's 88.1%).
 - **The stricter judges agree with one another**: Jev, OpenAI and Ternary
   correlate at $r$ 0.96–0.97 on the per-model Ceiling scores, Qwen at
   0.92–0.93 with them. Where Jev marks *partial* what Qwen

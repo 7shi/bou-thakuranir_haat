@@ -7,7 +7,7 @@ Bespoke Labs Nimble verdicts. The scores in
 [report-clef-flash.md](report-clef-flash.md) and
 [MODELS-clef-flash.svg](MODELS-clef-flash.svg) are the Clef Flash verdicts.
 This document records the grading run and how the verdicts compare across all
-63 models. The same comparison for `results-<lang>/`:
+62 models. The same comparison for `results-<lang>/`:
 [models/CLEF-FLASH.md](../../models/CLEF-FLASH.md).
 
 **Frozen.** Jev is the default judge, and Clef Flash is no longer run
@@ -53,7 +53,7 @@ Each question counts as its most probable verdict (the stricter one on a tie),
 and scores are `(correct + 0.5 · partial) / 50` in percent. Jev is the current
 `jev-1.14.0`.
 
-### Ceiling (63 Models)
+### Ceiling (62 Models)
 
 | Model | en Qwen | en Jev | en Nimble | en Clef | ja Qwen | ja Jev | ja Nimble | ja Clef |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -119,7 +119,6 @@ and scores are `(correct + 0.5 · partial) / 50` in percent. Jev is the current
 | `ollama_gemma4_12b-it-qat` | 83 | 75 | 81 | **91** | 82 | 72 | 80 | **86** |
 | `sarashina_sarashina3-nano` | 72 | 64 | 76 | **87** | 74 | 68 | 80 | **84** |
 | `ollama_qwen3.5_4b` | 79 | 71 | 74 | **90** | 72 | 64 | 74 | **79** |
-| `opencode_cat-jam-free` | 66 | 66 | 68 | **77** | 62 | 64 | 65 | **79** |
 
 Sorted by the Clef Flash score summed over both languages (ties by Nimble).
 
@@ -131,38 +130,38 @@ Sorted by the Clef Flash score summed over both languages (ties by Nimble).
   Nimble, e.g. `ollama_qwen3.5_4b` 74 → 90 (en), `sarashina_sarashina3-nano`
   76 → 87 (en), `openrouter_poolside_laguna-s-2.1_free` 69 → 83 (ja), against
   −1 to +8 points for the top 30 models. The range of English scores shrinks
-  from 68–99 (Nimble) to 77–100.
-- **Language gap**: Japanese is **−0.89%** below English on average, the
-  smallest of the four judges (Qwen −2.33%, Nimble −1.90%, Jev −4.81%).
-- **Correlation**: over the 126 model × language Ceiling scores, Pearson's
-  $r$ with Clef Flash is **0.932** for Qwen, **0.892** for Nimble and
-  **0.859** for Jev. Clef Flash tracks Qwen, the other lenient judge, most
+  from 74–99 (Nimble) to 87–100.
+- **Language gap**: Japanese is **−0.94%** below English on average, the
+  smallest of the four judges (Qwen −2.31%, Nimble −1.89%, Jev −4.85%).
+- **Correlation**: over the 124 model × language Ceiling scores, Pearson's
+  $r$ with Clef Flash is **0.912** for Qwen, **0.860** for Nimble and
+  **0.848** for Jev. Clef Flash tracks Qwen, the other lenient judge, most
   closely.
 
-### Verdict transitions (6,600 Questions)
+### Verdict transitions (6,500 Questions)
 
-Across the 128 judged runs here plus the canonical Gemma Ceiling and Hybrid8
-runs (66 runs and 3,300 questions per language, Ceiling and Hybrid8 combined):
+Across the 126 judged runs here plus the canonical Gemma Ceiling and Hybrid8
+runs (65 runs and 3,250 questions per language, Ceiling and Hybrid8 combined):
 
 #### Nimble vs. Clef Flash
 
 | Nimble \ Clef (en) | correct | partial | incorrect |
 | :--- | ---: | ---: | ---: |
-| **correct** | 2,802 | 75 | 0 |
-| **partial** | 303 | 89 | 2 |
-| **incorrect** | 6 | 3 | 20 |
+| **correct** | 2,778 | 73 | 0 |
+| **partial** | 297 | 79 | 2 |
+| **incorrect** | 5 | 0 | 16 |
 
-*Agreement: 2,911 / 3,300 (88.2%)*
+*Agreement: 2,873 / 3,250 (88.4%)*
 
 | Nimble \ Clef (ja) | correct | partial | incorrect |
 | :--- | ---: | ---: | ---: |
-| **correct** | 2,740 | 55 | 0 |
-| **partial** | 319 | 116 | 2 |
-| **incorrect** | 5 | 31 | 32 |
+| **correct** | 2,713 | 55 | 0 |
+| **partial** | 316 | 108 | 2 |
+| **incorrect** | 4 | 22 | 30 |
 
-*Agreement: 2,888 / 3,300 (87.5%)*
+*Agreement: 2,851 / 3,250 (87.7%)*
 
-The main shift is Nimble *partial* → Clef *correct* (303 in en, 319 in ja),
+The main shift is Nimble *partial* → Clef *correct* (297 in en, 316 in ja),
 four to six times the reverse. Although both are fine-tuned from Qwen 3.5 9B
 and receive the same input, Clef Flash accepts most of the omissions that
 Nimble marks *partial*.
@@ -171,44 +170,44 @@ Nimble marks *partial*.
 
 | Qwen \ Clef (en) | correct | partial | incorrect |
 | :--- | ---: | ---: | ---: |
-| **correct** | 2,998 | 89 | 0 |
-| **partial** | 104 | 61 | 0 |
-| **incorrect** | 9 | 17 | 22 |
+| **correct** | 2,973 | 88 | 0 |
+| **partial** | 99 | 52 | 0 |
+| **incorrect** | 8 | 12 | 18 |
 
-*Agreement: 3,081 / 3,300 (93.4%)*
+*Agreement: 3,043 / 3,250 (93.6%)*
 
 | Qwen \ Clef (ja) | correct | partial | incorrect |
 | :--- | ---: | ---: | ---: |
-| **correct** | 2,908 | 71 | 2 |
-| **partial** | 142 | 86 | 0 |
-| **incorrect** | 14 | 45 | 32 |
+| **correct** | 2,882 | 71 | 2 |
+| **partial** | 139 | 79 | 0 |
+| **incorrect** | 12 | 35 | 30 |
 
-*Agreement: 3,026 / 3,300 (91.7%)*
+*Agreement: 2,991 / 3,250 (92.0%)*
 
 Clef Flash agrees with Qwen more than with any other judge. Where they differ,
-Clef Flash is the more lenient for Qwen's *partial* verdicts (104 / 142 moved up
+Clef Flash is the more lenient for Qwen's *partial* verdicts (99 / 139 moved up
 to *correct*, none down), and it moves more than half of Qwen's *incorrect*
-verdicts up (26 of 48 in en, 59 of 91 in ja).
+verdicts up (20 of 38 in en, 47 of 77 in ja).
 
 #### Jev vs. Clef Flash
 
 | Jev \ Clef (en) | correct | partial | incorrect |
 | :--- | ---: | ---: | ---: |
-| **correct** | 2,633 | 61 | 0 |
-| **partial** | 472 | 96 | 0 |
-| **incorrect** | 6 | 10 | 22 |
+| **correct** | 2,609 | 60 | 0 |
+| **partial** | 467 | 85 | 0 |
+| **incorrect** | 4 | 7 | 18 |
 
-*Agreement: 2,751 / 3,300 (83.4%)*
+*Agreement: 2,712 / 3,250 (83.4%)*
 
 | Jev \ Clef (ja) | correct | partial | incorrect |
 | :--- | ---: | ---: | ---: |
-| **correct** | 2,395 | 25 | 1 |
-| **partial** | 662 | 135 | 2 |
-| **incorrect** | 7 | 42 | 31 |
+| **correct** | 2,370 | 25 | 1 |
+| **partial** | 656 | 127 | 2 |
+| **incorrect** | 7 | 33 | 29 |
 
-*Agreement: 2,561 / 3,300 (77.6%)*
+*Agreement: 2,526 / 3,250 (77.7%)*
 
-Jev *partial* → Clef *correct* (472 in en, 662 in ja) is the largest single
+Jev *partial* → Clef *correct* (467 in en, 656 in ja) is the largest single
 shift in the three comparisons.
 
 ### Hybrid8 vs. Ceiling

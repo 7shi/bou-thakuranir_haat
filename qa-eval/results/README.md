@@ -158,7 +158,6 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `opencode:mimo-v2.6-flash-free` | 95 (45/5/0) | 89 (41/7/2) |
 | `opencode:mimo-v2.5-free` | 95 (45/5/0) | 87 (38/11/1) |
 | `opencode:big-pickle` | 91 (41/9/0) | 86 (36/14/0) |
-| `opencode:cat-jam-free` | 66 (25/16/9) | 64 (25/14/11) |
 | `openrouter:stealth/ox-alpha` (320B-A18B) | 98 (48/2/0) | 96 (46/4/0) |
 | `openrouter:stealth/crouton-alpha` | 94 (44/6/0) | 89 (39/11/0) |
 | `openrouter:stealth/space-bunny-alpha` | 88 (38/12/0) | 80 (30/20/0) |
@@ -199,11 +198,11 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   incorrect), so neighbours there differ by one or two questions, within the
   grading noise. [jev/README.md](jev/README.md)'s expected score E is the finer tiebreaker.
 * **The floor sits far below.** English goes down to 64 (`sarashina3-nano`) and
-  Japanese to 64 (`qwen3.5:4b`, `cat-jam-free` and both
-  `poolside/laguna-*-2.1:free`), even with the gold chapters
+  Japanese to 64 (`qwen3.5:4b` and both `poolside/laguna-*-2.1:free`),
+  even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 79 of the 82 models score lower in
+* **Japanese costs almost every model.** 78 of the 81 models score lower in
   Japanese; only `sarashina3-nano` (4 points) and `gemini-3.8-flash` (1 point)
   score higher, and `gemini-4-neon` ties.
   The largest English-to-Japanese gaps are the 18 points of
@@ -247,7 +246,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   grading noise.
 * **`opencode:glm-5.4` scores far below its predecessor `opencode:glm-5.3`.**
   It scores 69/68 against 98/96, 29 points lower in English and 28 in
-  Japanese, near `cat-jam-free`'s 66/64. Every single-chapter question
+  Japanese. Every single-chapter question
   (1–25) is correct in both languages; all the losses are on the `cross`
   questions (26–50), with 6 incorrect in English and 7 in Japanese. The
   answers are not empty or truncated: on the `cross` questions they average

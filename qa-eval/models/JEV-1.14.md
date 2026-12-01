@@ -32,18 +32,18 @@ English, 902 → 924 in Japanese; see [JEV.md](JEV.md#cost)).
 | --- | ---: | ---: | ---: | ---: | --- |
 | `results-en/` | 728/750 (97.1%) | 3 | 15 | 4 | 0.845 → 0.812 |
 | `results-ja/` | 724/750 (96.5%) | 15 | 6 | 5 | 0.823 → 0.788 |
-| `results/` en | 2,881/3,000 (96.0%) | 47 | 67 | 5 | |
-| `results/` ja | 2,849/3,000 (95.0%) | 70 | 74 | 7 | |
+| `results/` en | 2,834/2,950 (96.1%) | 47 | 67 | 2 | |
+| `results/` ja | 2,802/2,950 (95.0%) | 70 | 74 | 4 | |
 
 "Other changes" are moves to or from *incorrect*, all between *partial* and
 *incorrect*; no verdict moves between *correct* and *incorrect*. The mean
-confidence is lower under 1.14.0 in every set (`results/` as a whole: 0.808 →
-0.771).
+confidence is lower under 1.14.0 in every set (`results/` as a whole: 0.807 →
+0.770).
 
 - **Not uniformly stricter or more lenient.** Almost every change is a
   *correct* ↔ *partial* flip near the boundary, in both directions. On
   `results-en/` 1.14.0 is more lenient (15 upgrades against 3 downgrades), on
-  `results-ja/` stricter (6 against 15); on the 120 `results/` files the two
+  `results-ja/` stricter (6 against 15); on the 118 `results/` files the two
   directions roughly cancel in both languages.
 - **The incorrect column barely moves**, as between qwen and 1.13.0
   ([JEV.md](JEV.md#uniformly-stricter-almost-only-correct--partial)): the
@@ -80,7 +80,7 @@ slightly: Ceiling 0.960 vs 0.880.
 
 Per-model scores move by −4 to +5 points, within the one-or-two-question noise
 noted in [results/README.md](../results/README.md#ceiling-comparing-answerer-models),
-and the mean change is about zero (+0.25 points in English, +0.05 in
+and the mean change is about zero (+0.31 points in English, +0.10 in
 Japanese). The current table is in [results/README.md](../results/README.md); the
 per-model diff is that of [results/report.md](../results/report.md) against
 [results/jev-1.13.0/report-jev.md](../results/jev-1.13.0/report-jev.md).

@@ -55,7 +55,6 @@ as "_").
 | `openai_gpt-6-sol` | ceiling | 98 (48/2/0) | 100 (50/0/0) |
 | `openai_gpt-6.1-sol` | ceiling | 99 (49/1/0) | 100 (50/0/0) |
 | `opencode_big-pickle` | ceiling | 99 (49/1/0) | 100 (50/0/0) |
-| `opencode_cat-jam-free` | ceiling | 77 (31/15/4) | 79 (31/17/2) |
 | `opencode_fledge-alpha-free` | ceiling | 99 (49/1/0) | 98 (48/2/0) |
 | `opencode_glm-5.3` | ceiling | 100 (50/0/0) | 100 (50/0/0) |
 | `opencode_ling-3.1-flash-free` | ceiling | 100 (50/0/0) | 100 (50/0/0) |
@@ -130,7 +129,6 @@ language). A question absent from every column of a row was graded
 | `openai_gpt-6-sol` | ceiling | 22, 28 | — | — | — |
 | `openai_gpt-6.1-sol` | ceiling | 22 | — | — | — |
 | `opencode_big-pickle` | ceiling | 34 | — | — | — |
-| `opencode_cat-jam-free` | ceiling | 22, 26, 28, 29, 32, 33, 34, 35, 37, 38, 42, 43, 44, 47, 50 | 30, 36, 39, 46 | 27, 28, 29, 30, 32, 33, 34, 36, 37, 41, 42, 43, 44, 45, 47, 48, 49 | 31, 39 |
 | `opencode_fledge-alpha-free` | ceiling | 22 | — | 28, 46 | — |
 | `opencode_glm-5.3` | ceiling | — | — | — | — |
 | `opencode_ling-3.1-flash-free` | ceiling | — | — | — | — |

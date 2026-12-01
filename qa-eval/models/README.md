@@ -49,18 +49,18 @@ from a judge is therefore:
 ## Strictness
 
 Over the 1,500 questions of `results-en/` and `results-ja/` (15 methods × 50
-questions × 2 languages), and the mean Ceiling score over the 63 models × 2
+questions × 2 languages), and the mean Ceiling score over the 62 models × 2
 languages in `results/`:
 
-| Judge | Correct | Partial | Incorrect | Ceiling mean (126) | 100% in both languages |
+| Judge | Correct | Partial | Incorrect | Ceiling mean (124) | 100% in both languages |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Clef Flash | 1,216 (81.1%) | 155 | 129 | 96.3% | 6 models |
-| Qwen | 1,137 (75.8%) | 183 | 180 | 94.9% | 13 models |
-| Nimble | 1,075 (71.7%) | 261 | 164 | 92.2% | 0 |
-| OpenAI | 1,000 (66.7%) | 346 | 154 | 89.6% | 1 model |
-| Ternary | 968 (64.5%) | 343 | 189 | 88.2% | 0 |
-| Jev | 947 (63.1%) | 381 | 172 | 87.8% | 0 |
-| Clef | 914 (60.9%) | 423 | 163 | 85.4% | 0 |
+| Clef Flash | 1,216 (81.1%) | 155 | 129 | 96.6% | 6 models |
+| Qwen | 1,137 (75.8%) | 183 | 180 | 95.4% | 13 models |
+| Nimble | 1,075 (71.7%) | 261 | 164 | 92.6% | 0 |
+| OpenAI | 1,000 (66.7%) | 346 | 154 | 89.9% | 1 model |
+| Ternary | 968 (64.5%) | 343 | 189 | 88.6% | 0 |
+| Jev | 947 (63.1%) | 381 | 172 | 88.1% | 0 |
+| Clef | 914 (60.9%) | 423 | 163 | 85.7% | 0 |
 
 The *incorrect* counts are similar (129–189); the judges differ mainly in where
 they draw the line between *correct* and *partial*. The three cloud judges
@@ -70,9 +70,9 @@ Qwen, and Clef Flash and Clef sit beyond the two ends.
 ## Closeness to Qwen and to Jev
 
 Four measures of closeness to a base judge: verdict agreement on the 1,500
-questions of `results-<lang>/` and on the 6,600 questions of `results/` (63
+questions of `results-<lang>/` and on the 6,500 questions of `results/` (62
 models' Ceiling plus the Hybrid8 runs), and Pearson's $r$ and the mean
-absolute difference of the 126 Ceiling scores (the signed mean difference in
+absolute difference of the 124 Ceiling scores (the signed mean difference in
 parentheses; negative is stricter than the base). The overall rank averages the
 four ranks.
 
@@ -80,23 +80,23 @@ four ranks.
 
 | Rank | Judge | Agreement (methods) | Agreement (models) | $r$ | \|diff\| (diff) |
 | :---: | :--- | ---: | ---: | ---: | :---: |
-| 1 | Nimble | 89.8% | 90.2% | 0.959 | 3.2 (−2.7) |
-| 2 | Clef Flash | 88.3% | 92.5% | 0.932 | 2.5 (+1.5) |
-| 3 | OpenAI | 86.3% | 87.1% | 0.916 | 5.5 (−5.3) |
-| 4 | Ternary | 84.3% | 85.8% | 0.934 | 6.7 (−6.6) |
-| 5 | Jev | 85.3% | 84.7% | 0.929 | 7.2 (−7.1) |
-| 6 | Clef | 81.3% | 79.0% | 0.850 | 9.6 (−9.5) |
+| 1 | Nimble | 89.8% | 90.1% | 0.947 | 3.2 (−2.8) |
+| 2 | Clef Flash | 88.3% | 92.8% | 0.912 | 2.4 (+1.3) |
+| 3 | OpenAI | 86.3% | 87.1% | 0.921 | 5.5 (−5.5) |
+| 4 | Ternary | 84.3% | 85.8% | 0.942 | 6.8 (−6.8) |
+| 5 | Jev | 85.3% | 84.6% | 0.931 | 7.3 (−7.3) |
+| 6 | Clef | 81.3% | 78.9% | 0.849 | 9.7 (−9.7) |
 
 ### Jev as the base
 
 | Rank | Judge | Agreement (methods) | Agreement (models) | $r$ | \|diff\| (diff) |
 | :---: | :--- | ---: | ---: | ---: | :---: |
-| 1 | Ternary | 89.3% | 89.2% | 0.965 | 2.2 (+0.5) |
-| 2 | OpenAI | 89.1% | 89.7% | 0.960 | 2.4 (+1.8) |
-| 3 | Clef | 87.1% | 84.5% | 0.915 | 3.3 (−2.4) |
-| 4 | Nimble | 86.9% | 86.5% | 0.911 | 4.6 (+4.5) |
-| 5 | Qwen | 85.3% | 84.7% | 0.929 | 7.2 (+7.1) |
-| 6 | Clef Flash | 78.3% | 80.5% | 0.859 | 8.6 (+8.6) |
+| 1 | Ternary | 89.3% | 89.2% | 0.961 | 2.2 (+0.5) |
+| 2 | OpenAI | 89.1% | 89.6% | 0.955 | 2.4 (+1.8) |
+| 3 | Clef | 87.1% | 84.4% | 0.908 | 3.3 (−2.4) |
+| 4 | Nimble | 86.9% | 86.5% | 0.907 | 4.7 (+4.5) |
+| 5 | Qwen | 85.3% | 84.6% | 0.931 | 7.3 (+7.3) |
+| 6 | Clef Flash | 78.3% | 80.6% | 0.848 | 8.5 (+8.5) |
 
 - Jev, OpenAI and Ternary agree closely with one another ($r$ 0.96–0.97), so
   the strict cloud verdicts are consistent across vendors and APIs.

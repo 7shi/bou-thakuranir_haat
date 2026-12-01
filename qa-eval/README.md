@@ -150,7 +150,7 @@ Segment ∪ Line (VECTOR-HYBRID), en / ja:
 ### Qwen as the Original Judge — [models/QWEN.md](models/QWEN.md)
 
 * **Frozen:** `ollama:qwen3.6` ([judge.py](judge.py), a reason followed by the verdict) graded every result before Jev. Its verdicts stay in `judge/` and its version of the table above is in [models/QWEN.md](models/QWEN.md).
-* **Too Lenient to Separate:** It scores Ceiling 0.990 in both languages and Hybrid k=10 0.980 in English, and 13 of the 63 answerer models in `results/` reach 100% on Ceiling in both languages.
+* **Too Lenient to Separate:** It scores Ceiling 0.990 in both languages and Hybrid k=10 0.980 in English, and 13 of the 62 answerer models in `results/` reach 100% on Ceiling in both languages.
 
 ### Nimble as a Local Judge — [models/NIMBLE.md](models/NIMBLE.md)
 

@@ -122,7 +122,7 @@ Segment ∪ Line (VECTOR-HYBRID), 英語 / 日本語:
 ### 元の判定 qwen (Qwen as the Original Judge) — [models/QWEN.md](models/QWEN.md)
 
 * **凍結:** Jev の前は `ollama:qwen3.6`（[judge.py](judge.py)。理由を書いてから判定する）がすべての結果を判定していました。判定結果は `judge/` に残し、上の表の qwen 版は [models/QWEN.md](models/QWEN.md) にあります。
-* **甘すぎて差が付かない:** Ceiling は両言語とも 0.990、英語の Hybrid k=10 は 0.980 で、`results/` の63の回答モデルのうち13モデルが日英とも Ceiling 100% になります。
+* **甘すぎて差が付かない:** Ceiling は両言語とも 0.990、英語の Hybrid k=10 は 0.980 で、`results/` の62の回答モデルのうち13モデルが日英とも Ceiling 100% になります。
 ### Nimble によるローカル判定 (Nimble as a Local Judge) — [models/NIMBLE.md](models/NIMBLE.md)
 
 * **ローカルかつ無料:** Bespoke Labs の [Nimble](https://ollama.com/library/nimble)（Qwen 3.5 9B をファインチューニング、Apache 2.0）は Ollama 経由（`ollama pull nimble`）で直接動作し、クラウド API 費用なしで決定モデルの判定を利用できます。

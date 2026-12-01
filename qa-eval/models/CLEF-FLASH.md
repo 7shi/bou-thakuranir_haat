@@ -5,7 +5,7 @@ per language = 1,500 requests in total) was re-graded with Cloudflare's
 **[Clef Flash](https://ollama.com/library/clef-flash)** (hosted locally via
 Ollama) and compared with the existing **`ollama:qwen3.6`**, TypeSafe **Jev**
 (`jev-1.14.0`) and Bespoke Labs **Nimble** verdicts. For the multi-model
-comparison across 63 models in `results/`, see
+comparison across 62 models in `results/`, see
 [results/clef-flash/README.md](../results/clef-flash/README.md).
 
 Clef Flash is the second System One model on Ollama after Nimble, and the two

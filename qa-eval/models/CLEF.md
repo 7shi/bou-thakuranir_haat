@@ -5,7 +5,7 @@ per language = 1,500 requests in total) was re-graded with Cloudflare's
 **[Clef](https://ollama.com/library/clef)** (hosted locally via Ollama) and
 compared with the existing **`ollama:qwen3.6`**, TypeSafe **Jev**
 (`jev-1.14.0`), Bespoke Labs **Nimble** and Cloudflare **Clef Flash** verdicts.
-For the multi-model comparison across 63 models in `results/`, see
+For the multi-model comparison across 62 models in `results/`, see
 [results/clef/README.md](../results/clef/README.md).
 
 Clef is the larger sibling of Clef Flash ([CLEF-FLASH.md](CLEF-FLASH.md)), so
@@ -229,8 +229,8 @@ Clef handles refusals and factual errors reliably, but it reads the rubric
 more strictly than written: an answer that covers the essential facts should
 get full marks, and Clef often withholds them. It is also three times slower
 than Nimble, and across models its scores correlate with Qwen,
-Nimble and Clef Flash ($r$ = 0.81–0.85) less than any two of the other four
-judges do with each other (0.86–0.96; see
+Nimble and Clef Flash ($r$ = 0.80–0.85) at or below the weakest pair among
+the other four judges (0.85–0.95 between any two; see
 [results/clef/README.md](../results/clef/README.md)). For this evaluation, Nimble remains the
 default local judge: it grades no refusal *correct*, and it is less strict
 than Clef on answers that cover the essential facts. Clef's verdicts are kept
