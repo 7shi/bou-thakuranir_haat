@@ -97,6 +97,8 @@ as "_").
 | `sarashina_sarashina3-mini` | ceiling | 76 (26/24/0) | 70 (25/20/5) |
 | `sarashina_sarashina3-nano` | ceiling | 64 (19/26/5) | 68 (22/24/4) |
 | `strata_Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S` | ceiling | 96 (46/4/0) | 95 (45/5/0) |
+| `strata_inkling-2-mini-sq-20` | ceiling | 89 (39/11/0) | 82 (33/16/1) |
+| `strata_ornith-1.5-35b-a3b-q4_k_m` | ceiling | 92 (42/8/0) | 88 (38/12/0) |
 | `google_gemma-4-31b-it` | hybrid8 | 87 (39/9/2) | 81 (32/17/1) |
 | `ollama_qwen3.8` | hybrid8 | 92 (42/8/0) | 87 (39/9/2) |
 | `openrouter_stealth_ox-alpha` | hybrid8 | 97 (47/3/0) | 96 (46/4/0) |
@@ -188,6 +190,8 @@ language). A question absent from every column of a row was graded
 | `sarashina_sarashina3-mini` | ceiling | 22, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 50 | — | 7, 26, 27, 31, 33, 34, 35, 36, 37, 38, 39, 40, 43, 44, 45, 46, 47, 48, 49, 50 | 2, 22, 28, 29, 42 |
 | `sarashina_sarashina3-nano` | ceiling | 4, 6, 23, 26, 27, 28, 29, 30, 31, 32, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | 12, 21, 22, 33, 34 | 4, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 46, 47, 48, 49, 50 | 12, 14, 22, 42 |
 | `strata_Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S` | ceiling | 6, 36, 46, 50 | — | 31, 34, 42, 46, 48 | — |
+| `strata_inkling-2-mini-sq-20` | ceiling | 6, 26, 30, 31, 34, 36, 42, 46, 47, 48, 50 | — | 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 41, 43, 46, 47 | 42 |
+| `strata_ornith-1.5-35b-a3b-q4_k_m` | ceiling | 27, 29, 34, 36, 37, 39, 46, 50 | — | 27, 29, 30, 31, 35, 36, 37, 38, 42, 47, 48, 50 | — |
 | `google_gemma-4-31b-it` | hybrid8 | 26, 31, 32, 36, 37, 42, 46, 48, 50 | 17, 29 | 27, 30, 31, 32, 34, 35, 36, 39, 40, 41, 42, 43, 44, 46, 47, 48, 49 | 29 |
 | `ollama_qwen3.8` | hybrid8 | 26, 31, 32, 34, 36, 37, 42, 50 | — | 27, 30, 32, 35, 36, 37, 46, 47, 50 | 29, 42 |
 | `openrouter_stealth_ox-alpha` | hybrid8 | 31, 32, 50 | — | 27, 32, 34, 42 | — |

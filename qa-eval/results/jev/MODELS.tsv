@@ -155,6 +155,10 @@ ceiling-sarashina_sarashina3-nano-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-sarashina_sarashina3-nano-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-strata_Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-strata_Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_inkling-2-mini-sq-20-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_inkling-2-mini-sq-20-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_ornith-1.5-35b-a3b-q4_k_m-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_ornith-1.5-35b-a3b-q4_k_m-ja.tsv	jev-1.14.0	choice@19579e23
 hybrid8-ollama_qwen3.8-en.tsv	jev-1.14.0	choice@19579e23
 hybrid8-ollama_qwen3.8-ja.tsv	jev-1.14.0	choice@19579e23
 hybrid8-openrouter_stealth_ox-alpha-en.tsv	jev-1.14.0	choice@19579e23

@@ -136,6 +136,8 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `llama.cpp:Underdog-Saluki-27B-1.0-IQ2-mix` | 90 (40/10/0) | 83 (33/17/0) |
 | `llama.cpp:MAI-Code-1.1-Flash-Q2-XS` | 89 (39/11/0) | 80 (30/20/0) |
 | `strata:Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S` | 96 (46/4/0) | 95 (45/5/0) |
+| `strata:ornith-1.5-35b-a3b-q4_k_m` | 92 (42/8/0) | 88 (38/12/0) |
+| `strata:inkling-2-mini-sq-20` | 89 (39/11/0) | 82 (33/16/1) |
 | `openai:gpt-6-astra` | 94 (44/6/0) | 92 (42/8/0) |
 | `openai:gpt-6.1-sol` | 96 (46/4/0) | 89 (39/11/0) |
 | `openai:gpt-6-sol` | 96 (46/4/0) | 92 (42/8/0) |
@@ -200,7 +202,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `poolside/laguna-*-2.1:free`), even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 76 of the 79 models score lower in
+* **Japanese costs almost every model.** 78 of the 81 models score lower in
   Japanese; only `sarashina3-nano` (4 points) and `gemini-3.8-flash` (1 point)
   score higher, and `gemini-4-neon` ties.
   The largest English-to-Japanese gaps are the 18 points of
@@ -229,6 +231,15 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   scores 96/95 against qwen3.8's 97/91, 1 point lower in English and 4 points
   higher in Japanese, and above the two quantized 27B models in both
   languages.
+* **`strata:ornith-1.5-35b-a3b-q4_k_m` is the 35B-A3B MoE of the same Ornith
+  1.5 series as `ollama:ornith-1.5:122b`**, run with Strata from the
+  Q4_K_M GGUF. It reportedly shares the sparse-hybrid layout of Qwen 3.6
+  35B-A3B. It scores 92/88, 3 and 4 points below the 122B's 95/92, and 3
+  points above `ollama:qwen3.6` (35B-A3B)'s 89/85 in both languages.
+* **`strata:inkling-2-mini-sq-20` is Thinking Machines' Inkling 2 Mini**
+  (26.4B total, 3.4B active MoE that loops its middle layers), in Strata's
+  SQ-20 quantization, the largest of its three (about 19 GB). It scores
+  89/82, the lowest of the three Strata rows.
 * **`openrouter:stealth/space-bunny-alpha` is the pre-release of
   `openrouter:minimax/minimax-m3.1-flash:free`.** The release scores 89/81
   against the alpha's 88/80, 1 point higher in both languages, within the
