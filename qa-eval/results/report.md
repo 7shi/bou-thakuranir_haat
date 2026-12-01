@@ -66,7 +66,7 @@ as "_").
 | `opencode_big-pickle` | ceiling | 91 (41/9/0) | 86 (36/14/0) |
 | `opencode_fledge-alpha-free` | ceiling | 94 (44/6/0) | 93 (43/7/0) |
 | `opencode_glm-5.3` | ceiling | 98 (48/2/0) | 96 (46/4/0) |
-| `opencode_glm-5.4` | ceiling | 69 (25/19/6) | 68 (25/18/7) |
+| `opencode_glm-5.4` | ceiling | 99 (49/1/0) | 99 (49/1/0) |
 | `opencode_ling-3.1-flash-free` | ceiling | 97 (47/3/0) | 89 (39/11/0) |
 | `opencode_longcat-2.5-preview-free` | ceiling | 94 (44/6/0) | 87 (38/11/1) |
 | `opencode_mimo-v2.5-free` | ceiling | 95 (45/5/0) | 87 (38/11/1) |
@@ -159,7 +159,7 @@ language). A question absent from every column of a row was graded
 | `opencode_big-pickle` | ceiling | 3, 29, 32, 34, 36, 37, 40, 46, 47 | — | 26, 27, 28, 32, 34, 36, 37, 39, 40, 42, 43, 46, 47, 48 | — |
 | `opencode_fledge-alpha-free` | ceiling | 32, 34, 36, 37, 46, 50 | — | 27, 32, 34, 35, 43, 46, 47 | — |
 | `opencode_glm-5.3` | ceiling | 29, 33 | — | 32, 34, 46, 50 | — |
-| `opencode_glm-5.4` | ceiling | 26, 27, 28, 30, 31, 32, 33, 34, 35, 37, 38, 40, 43, 44, 45, 46, 47, 49, 50 | 29, 36, 39, 41, 42, 48 | 26, 27, 28, 30, 31, 32, 33, 35, 37, 38, 40, 41, 43, 44, 45, 46, 47, 50 | 29, 34, 36, 39, 42, 48, 49 |
+| `opencode_glm-5.4` | ceiling | 37 | — | 34 | — |
 | `opencode_ling-3.1-flash-free` | ceiling | 34, 35, 46 | — | 6, 27, 29, 30, 31, 32, 34, 35, 37, 40, 46 | — |
 | `opencode_longcat-2.5-preview-free` | ceiling | 30, 32, 33, 37, 39, 46 | — | 26, 34, 35, 37, 38, 39, 42, 43, 46, 47, 50 | 7 |
 | `opencode_mimo-v2.5-free` | ceiling | 33, 34, 37, 46, 47 | — | 20, 29, 33, 34, 36, 37, 42, 47, 48, 49, 50 | 38 |

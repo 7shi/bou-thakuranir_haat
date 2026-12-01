@@ -147,7 +147,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `openai:gpt-6-luna` | 95 (45/5/0) | 87 (37/13/0) |
 | `openai:gpt-5.6-luna` | 93 (43/7/0) | 90 (40/10/0) |
 | `opencode:glm-5.3` | 98 (48/2/0) | 96 (46/4/0) |
-| `opencode:glm-5.4` | 69 (25/19/6) | 68 (25/18/7) |
+| `opencode:glm-5.4` | 99 (49/1/0) | 99 (49/1/0) |
 | `opencode:muse-spark-1.3-contributor-free` | 99 (49/1/0) | 97 (47/3/0) |
 | `opencode:muse-spark-1.2-contributor-free` | 98 (48/2/0) | 97 (47/3/0) |
 | `opencode:union-alpha` | 97 (47/3/0) | 94 (44/6/0) |
@@ -190,9 +190,10 @@ The `opencode:*` rows are produced by a separate pipeline that drives the
 used for every other row — see [opencode/README.md](../opencode/README.md).)
 
 * **No model is perfect, and the top is compressed.** The best scores are 99
-  in English (`muse-spark-1.3-contributor-free`, followed by `glm-5.3`,
-  `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and `grok-4.7` at 98)
-  and 97 in Japanese (`muse-spark-1.3/1.2-contributor-free`). The 43 best
+  in English (`glm-5.4` and `muse-spark-1.3-contributor-free`, followed by
+  `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
+  `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 44 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -202,9 +203,9 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 78 of the 81 models score lower in
+* **Japanese costs almost every model.** 77 of the 81 models score lower in
   Japanese; only `sarashina3-nano` (4 points) and `gemini-3.8-flash` (1 point)
-  score higher, and `gemini-4-neon` ties.
+  score higher, and `gemini-4-neon` and `glm-5.4` tie.
   The largest English-to-Japanese gaps are the 18 points of
   `cohere/north-mini-code:free`, then `poolside/laguna-s-2.1:free`'s 16 and
   `poolside/laguna-xs-2.1:free`'s 15.
@@ -244,15 +245,10 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `openrouter:minimax/minimax-m3.1-flash:free`.** The release scores 89/81
   against the alpha's 88/80, 1 point higher in both languages, within the
   grading noise.
-* **`opencode:glm-5.4` scores far below its predecessor `opencode:glm-5.3`.**
-  It scores 69/68 against 98/96, 29 points lower in English and 28 in
-  Japanese. Every single-chapter question
-  (1–25) is correct in both languages; all the losses are on the `cross`
-  questions (26–50), with 6 incorrect in English and 7 in Japanese. The
-  answers are not empty or truncated: on the `cross` questions they average
-  longer than glm-5.3's (about 1,570 vs. 1,270 characters in English, 630
-  vs. 550 in Japanese), so the drop is in what they say, not in whether
-  they are produced.
+* **`opencode:glm-5.4` scores at the top, alongside its predecessor
+  `opencode:glm-5.3`.** It scores 99/99 against 98/96, losing a single
+  `cross` question to a partial in each language (Q37 in English, Q34 in
+  Japanese), and is the only model without a Japanese drop at that level.
 * **Three models needed `NO_THINK=1` to produce a usable ceiling run.**
   `ollama:gemma4:12b-it-qat` stays on task in English without it (the English
   row above), but in Japanese its thinking trace sometimes loses track of the
