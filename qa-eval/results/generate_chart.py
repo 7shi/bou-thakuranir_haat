@@ -65,13 +65,18 @@ def main() -> None:
     en_scores = [row[1] for row in rows]
     ja_scores = [row[2] for row in rows]
 
-    fig, ax = plt.subplots(figsize=(8, 8))
+    # Height grows with the model count so each row keeps room for its two
+    # bars and their labels; the fixed part covers the title, axis and legend.
+    fig, ax = plt.subplots(figsize=(8, max(4, 0.20 * len(models) + 1.5)))
     y = range(len(models))
-    height = 0.35
+    height = 0.30
+    # Each bar's centre sits this far from the row centre: half a bar plus half
+    # of a small gap between the English and Japanese bars.
+    offset = height / 2 + 0.05
     # After invert_yaxis, a smaller offset sits higher on screen, so English
     # (listed first) goes above Japanese for each model.
-    en_bars = ax.barh([i - height / 2 for i in y], en_scores, height=height, label="English")
-    ja_bars = ax.barh([i + height / 2 for i in y], ja_scores, height=height, label="Japanese")
+    en_bars = ax.barh([i - offset for i in y], en_scores, height=height, label="English")
+    ja_bars = ax.barh([i + offset for i in y], ja_scores, height=height, label="Japanese")
     # Each score just past its bar's end; the x-axis runs a little past 100
     # (below) so a 100 still has room for its label.
     for bars in (en_bars, ja_bars):
@@ -82,10 +87,15 @@ def main() -> None:
     ax.invert_yaxis()
     ax.set_xlabel("Score (correct × 2 + partial, out of 50 questions)")
     title_suffix = f" ({TSV_JUDGES[args.tsv_dir][0]})" if args.tsv_dir else ""
-    ax.set_title(f"Ceiling: per-model answerer comparison{title_suffix}")
+    # The legend sits in one row between the title and the plot (pad leaves
+    # room for it), so no rows have to be left empty inside the axes for it.
+    ax.set_title(f"Ceiling: per-model answerer comparison{title_suffix}", pad=22)
     ax.set_xlim(0, 105)
     ax.set_xticks(range(0, 101, 20))
-    ax.legend(loc="lower left")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, frameon=False)
+    # Matplotlib's default 5% margin grows with the figure height; keep only
+    # a sliver above the first and below the last row.
+    ax.margins(y=0.01)
     ax.grid(axis="x", alpha=0.3)
 
     fig.tight_layout()
