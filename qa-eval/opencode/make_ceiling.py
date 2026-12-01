@@ -24,11 +24,10 @@ prefix, so the model directory (and the model string handed to
 build_jsonl.py) is tagged with a "copilot_" prefix to keep it from colliding
 with an opencode run of a same-named model.
 
-`-f` is yargs array-type: with `-f file1.txt file2.txt "prompt"` it swallows
-the prompt as a third file and leaves the actual prompt (message) empty. The
-prompt is therefore placed first (as the positional message) and every gold
-chapter's file is appended after a single trailing `-f`, space-separated,
-rather than repeating `-f` per file.
+The prompt is placed first (as the positional message) and each gold
+chapter's file gets its own `-f` (`-f a.txt -f b.txt`). `-f` takes a single
+value per occurrence and the message is variadic, so with `-f a.txt b.txt`
+only a.txt is attached and "b.txt" is silently appended to the message text.
 
 Because opencode is a general coding-agent CLI rather than a plain
 answer-only completion, its replies tend to include extra framing beyond the
@@ -135,8 +134,7 @@ def main():
             cmd = f"copilot --model {args.model} --add-dir {shlex.quote(lang)} -s -p {shlex.quote(f'{file_list} {prompt}')} | tee {out_file}"
         else:
             prompt = f'{q["question"]}\n\n{ANSWER_ONLY_OPENCODE}'
-            file_list = " ".join(f"{lang}/{ch:02d}.txt" for ch in sorted(q["chapters"]))
-            files = f"-f {file_list}"
+            files = " ".join(f"-f {lang}/{ch:02d}.txt" for ch in sorted(q["chapters"]))
             cmd = f"opencode run -m {args.model} {shlex.quote(prompt)} {files} | tee {out_file}"
         lines.append(f"if [ ! -f {out_file} ]; then")
         if qid > 1:

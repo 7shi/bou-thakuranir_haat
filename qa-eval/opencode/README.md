@@ -43,12 +43,13 @@ regenerated per run — it's gitignored. Trying a different model means
 - **Resume-safe**: each question's line in `ceiling.sh` is guarded by a check
   for its `tmp/<model>-<lang>/<NN>.txt` output, so a re-run only answers what's
   missing.
-- **`-f` quirk**: `opencode run`'s `-f` option is yargs array-type — passed as
-  `-f file1.txt file2.txt "prompt"` it swallows the prompt as a third file,
-  leaving the actual message empty. `make_ceiling.py` avoids this by placing
-  the prompt first (as the positional message) and appending every gold
-  chapter's file after a single trailing `-f`, space-separated, rather than
-  repeating `-f` per file.
+- **One `-f` per file**: `opencode run`'s `-f` takes a single value per
+  occurrence, and the message is a variadic positional argument joined with
+  spaces. Passed as `-f file1.txt file2.txt`, only `file1.txt` is attached
+  and `file2.txt` is silently appended to the message text, so the model
+  answers a multi-chapter question from one chapter. `make_ceiling.py`
+  places the prompt first (as the positional message) and repeats `-f` for
+  each gold chapter's file (`-f file1.txt -f file2.txt`).
 - **Answer-only instruction**: `opencode` is a general coding-agent CLI, not a
   plain answer-only completion, so its replies tend to include extra framing
   beyond the bare answer — closing remarks, and citations of the attached
