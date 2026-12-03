@@ -161,6 +161,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `openrouter:stealth/ox-alpha` (320B-A18B) | 98 (48/2/0) | 96 (46/4/0) |
 | `openrouter:stealth/crouton-alpha` | 94 (44/6/0) | 89 (39/11/0) |
 | `openrouter:stealth/space-bunny-alpha` | 88 (38/12/0) | 80 (30/20/0) |
+| `openrouter:minimax/minimax-m4` | 94 (44/6/0) | 95 (45/5/0) |
 | `openrouter:minimax/minimax-m3.1-flash:free` | 89 (39/11/0) | 81 (31/19/0) |
 | `openrouter:minimax/minimax-m3:free` | 96 (46/4/0) | 91 (41/9/0) |
 | `openrouter:minimax/minimax-m2.7:free` | 87 (37/13/0) | 82 (32/18/0) |
@@ -199,7 +200,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `baidu/ernie-5.5-flash-preview:free`, followed by
   `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
   `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
-  `muse-spark-1.3/1.2-contributor-free` at 97). The 48 best
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 49 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -209,9 +210,9 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 82 of the 86 models score lower in
-  Japanese; only `sarashina3-nano` (4 points) and `gemini-3.8-flash` (1 point)
-  score higher, and `gemini-4-neon` and `glm-5.4` tie.
+* **Japanese costs almost every model.** 82 of the 87 models score lower in
+  Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
+  `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon` and `glm-5.4` tie.
   The largest English-to-Japanese gaps are the 18 points of
   `cohere/north-mini-code:free`, then `poolside/laguna-s-2.1:free`'s 16 and
   `poolside/laguna-xs-2.1:free`'s 15.
