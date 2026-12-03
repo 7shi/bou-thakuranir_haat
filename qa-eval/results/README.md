@@ -176,6 +176,11 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `openrouter:nvidia/nemotron-3.5-super-vl:free` | 95 (45/5/0) | 93 (43/7/0) |
 | `openrouter:nvidia/nemotron-3.5-lightning:free` | 85 (35/15/0) | 77 (29/19/2) |
 | `openrouter:reflection/beam-1.0-501b-a23b` | 96 (46/4/0) | 89 (40/9/1) |
+| `openrouter:amazon/ergo-1.0` | 96 (46/4/0) | 95 (45/5/0) |
+| `openrouter:baidu/ernie-5.5-flash-preview:free` | 99 (49/1/0) | 94 (44/6/0) |
+| `openrouter:tencent/hy4` | 97 (47/3/0) | 95 (45/5/0) |
+| `openrouter:tencent/hy4-flash` | 92 (42/8/0) | 90 (41/8/1) |
+| `openrouter:xiaomi/mimo-v2.6-pro` | 96 (46/4/0) | 89 (40/9/1) |
 | `openrouter:xingchen-agi/xing4.0-29b-a4b:free` | 80 (32/16/2) | 68 (23/22/5) |
 | `sarashina:sarashina3-mini` | 76 (26/24/0) | 70 (25/20/5) |
 | `sarashina:sarashina3-nano` | 64 (19/26/5) | 68 (22/24/4) |
@@ -190,10 +195,11 @@ The `opencode:*` rows are produced by a separate pipeline that drives the
 used for every other row — see [opencode/README.md](../opencode/README.md).)
 
 * **No model is perfect, and the top is compressed.** The best scores are 99
-  in English (`glm-5.4` and `muse-spark-1.3-contributor-free`, followed by
+  in English (`glm-5.4`, `muse-spark-1.3-contributor-free` and
+  `baidu/ernie-5.5-flash-preview:free`, followed by
   `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
   `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
-  `muse-spark-1.3/1.2-contributor-free` at 97). The 44 best
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 48 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -203,7 +209,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 77 of the 81 models score lower in
+* **Japanese costs almost every model.** 82 of the 86 models score lower in
   Japanese; only `sarashina3-nano` (4 points) and `gemini-3.8-flash` (1 point)
   score higher, and `gemini-4-neon` and `glm-5.4` tie.
   The largest English-to-Japanese gaps are the 18 points of

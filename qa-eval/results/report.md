@@ -75,7 +75,9 @@ as "_").
 | `opencode_muse-spark-1.3-contributor-free` | ceiling | 99 (49/1/0) | 97 (47/3/0) |
 | `opencode_step-5-preview-free` | ceiling | 95 (45/5/0) | 86 (37/12/1) |
 | `opencode_union-alpha` | ceiling | 97 (47/3/0) | 94 (44/6/0) |
+| `openrouter_amazon_ergo-1.0` | ceiling | 96 (46/4/0) | 95 (45/5/0) |
 | `openrouter_apodex_apodex-1.1-mini_free` | ceiling | 92 (42/8/0) | 88 (38/12/0) |
+| `openrouter_baidu_ernie-5.5-flash-preview_free` | ceiling | 99 (49/1/0) | 94 (44/6/0) |
 | `openrouter_cohere_north-mini-code_free` | ceiling | 83 (34/15/1) | 65 (22/21/7) |
 | `openrouter_deepseek_deepseek-v4.1-flash` | ceiling | 94 (44/6/0) | 87 (38/11/1) |
 | `openrouter_deepseek_deepseek-v4.1-flash-1017` | ceiling | 93 (44/5/1) | 89 (39/11/0) |
@@ -93,6 +95,9 @@ as "_").
 | `openrouter_stealth_crouton-alpha` | ceiling | 94 (44/6/0) | 89 (39/11/0) |
 | `openrouter_stealth_ox-alpha` | ceiling | 98 (48/2/0) | 96 (46/4/0) |
 | `openrouter_stealth_space-bunny-alpha` | ceiling | 88 (38/12/0) | 80 (30/20/0) |
+| `openrouter_tencent_hy4` | ceiling | 97 (47/3/0) | 95 (45/5/0) |
+| `openrouter_tencent_hy4-flash` | ceiling | 92 (42/8/0) | 90 (41/8/1) |
+| `openrouter_xiaomi_mimo-v2.6-pro` | ceiling | 96 (46/4/0) | 89 (40/9/1) |
 | `openrouter_xingchen-agi_xing4.0-29b-a4b_free` | ceiling | 80 (32/16/2) | 68 (23/22/5) |
 | `sarashina_sarashina3-mini` | ceiling | 76 (26/24/0) | 70 (25/20/5) |
 | `sarashina_sarashina3-nano` | ceiling | 64 (19/26/5) | 68 (22/24/4) |
@@ -168,7 +173,9 @@ language). A question absent from every column of a row was graded
 | `opencode_muse-spark-1.3-contributor-free` | ceiling | 50 | — | 34, 43, 46 | — |
 | `opencode_step-5-preview-free` | ceiling | 29, 37, 40, 46, 48 | — | 26, 28, 30, 31, 34, 36, 37, 39, 40, 43, 46, 48 | 29 |
 | `opencode_union-alpha` | ceiling | 29, 30, 34 | — | 34, 37, 41, 42, 44, 46 | — |
+| `openrouter_amazon_ergo-1.0` | ceiling | 6, 27, 34, 37 | — | 23, 32, 34, 40, 46 | — |
 | `openrouter_apodex_apodex-1.1-mini_free` | ceiling | 27, 28, 33, 34, 36, 37, 39, 46 | — | 29, 30, 33, 34, 35, 36, 37, 41, 42, 43, 46, 50 | — |
+| `openrouter_baidu_ernie-5.5-flash-preview_free` | ceiling | 37 | — | 29, 30, 34, 38, 48, 50 | — |
 | `openrouter_cohere_north-mini-code_free` | ceiling | 23, 26, 28, 30, 33, 35, 36, 37, 40, 42, 43, 46, 47, 49, 50 | 17 | 6, 26, 27, 30, 31, 32, 33, 34, 36, 37, 38, 39, 40, 41, 42, 43, 44, 47, 48, 49, 50 | 12, 16, 22, 28, 29, 35, 46 |
 | `openrouter_deepseek_deepseek-v4.1-flash` | ceiling | 6, 31, 32, 36, 37, 40 | — | 31, 32, 34, 35, 37, 40, 42, 46, 47, 48, 50 | 29 |
 | `openrouter_deepseek_deepseek-v4.1-flash-1017` | ceiling | 6, 29, 34, 36, 37 | 17 | 23, 26, 27, 29, 30, 34, 36, 37, 46, 47, 48 | — |
@@ -186,6 +193,9 @@ language). A question absent from every column of a row was graded
 | `openrouter_stealth_crouton-alpha` | ceiling | 31, 34, 36, 37, 39, 50 | — | 27, 28, 29, 32, 34, 37, 41, 43, 46, 48, 50 | — |
 | `openrouter_stealth_ox-alpha` | ceiling | 32, 37 | — | 32, 34, 35, 42 | — |
 | `openrouter_stealth_space-bunny-alpha` | ceiling | 6, 28, 30, 31, 32, 34, 35, 37, 41, 42, 45, 46 | — | 5, 26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 42, 43, 44, 46, 47, 50 | — |
+| `openrouter_tencent_hy4` | ceiling | 33, 35, 42 | — | 23, 30, 32, 34, 41 | — |
+| `openrouter_tencent_hy4-flash` | ceiling | 6, 26, 28, 34, 35, 37, 40, 46 | — | 34, 35, 36, 37, 40, 41, 46, 47 | 29 |
+| `openrouter_xiaomi_mimo-v2.6-pro` | ceiling | 26, 32, 37, 46 | — | 23, 26, 28, 32, 34, 35, 37, 46, 50 | 29 |
 | `openrouter_xingchen-agi_xing4.0-29b-a4b_free` | ceiling | 26, 28, 29, 30, 31, 32, 33, 34, 37, 38, 40, 43, 45, 46, 47, 50 | 36, 42 | 3, 6, 18, 26, 27, 29, 31, 33, 35, 36, 37, 38, 39, 41, 42, 43, 44, 45, 47, 48, 49, 50 | 28, 30, 32, 34, 46 |
 | `sarashina_sarashina3-mini` | ceiling | 22, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 50 | — | 7, 26, 27, 31, 33, 34, 35, 36, 37, 38, 39, 40, 43, 44, 45, 46, 47, 48, 49, 50 | 2, 22, 28, 29, 42 |
 | `sarashina_sarashina3-nano` | ceiling | 4, 6, 23, 26, 27, 28, 29, 30, 31, 32, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 | 12, 21, 22, 33, 34 | 4, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 46, 47, 48, 49, 50 | 12, 14, 22, 42 |
