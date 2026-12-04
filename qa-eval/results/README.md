@@ -126,6 +126,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `ollama:gemma4:26b-a4b-it-qat` | 85 (36/13/1) | 83 (33/17/0) |
 | `ollama:gemma4:12b-it-qat` | 75 (30/15/5) | 72 (27/18/5) |
 | `ollama:muse-glimmer` (30B) | 93 (43/7/0) | 92 (42/8/0) |
+| `ollama:qwen4` (35B-A3B) | 97 (48/1/1) | 89 (41/7/2) |
 | `ollama:qwen3.8` (27B) | 97 (47/3/0) | 91 (42/7/1) |
 | `ollama:qwen3.6` (35B-A3B) | 89 (39/11/0) | 85 (35/15/0) |
 | `ollama:qwen3.5:9b` | 78 (30/18/2) | 72 (25/22/3) |
@@ -202,7 +203,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `baidu/ernie-5.5-flash-preview:free`, followed by
   `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
   `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
-  `muse-spark-1.3/1.2-contributor-free` at 97). The 51 best
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 52 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -212,7 +213,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 83 of the 89 models score lower in
+* **Japanese costs almost every model.** 84 of the 90 models score lower in
   Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
   `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon`, `glm-5.4` and
   `thinkingmachines/inkling-2-small` tie.

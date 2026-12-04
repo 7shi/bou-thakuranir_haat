@@ -71,6 +71,8 @@ ceiling-ollama_qwen3.6-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-ollama_qwen3.6-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-ollama_qwen3.8-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-ollama_qwen3.8-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-ollama_qwen4-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-ollama_qwen4-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openai_gpt-5.6-luna-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openai_gpt-5.6-luna-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openai_gpt-5.6-sol-en.tsv	jev-1.14.0	choice@19579e23
