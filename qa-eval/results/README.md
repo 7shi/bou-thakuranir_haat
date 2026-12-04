@@ -182,6 +182,8 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `openrouter:tencent/hy4` | 97 (47/3/0) | 95 (45/5/0) |
 | `openrouter:tencent/hy4-flash` | 92 (42/8/0) | 90 (41/8/1) |
 | `openrouter:xiaomi/mimo-v2.6-pro` | 96 (46/4/0) | 89 (40/9/1) |
+| `openrouter:moonshotai/kimi-k2.5` | 93 (43/7/0) | 91 (41/9/0) |
+| `openrouter:thinkingmachines/inkling-2-small` | 94 (44/6/0) | 94 (44/6/0) |
 | `openrouter:xingchen-agi/xing4.0-29b-a4b:free` | 80 (32/16/2) | 68 (23/22/5) |
 | `sarashina:sarashina3-mini` | 76 (26/24/0) | 70 (25/20/5) |
 | `sarashina:sarashina3-nano` | 64 (19/26/5) | 68 (22/24/4) |
@@ -200,7 +202,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `baidu/ernie-5.5-flash-preview:free`, followed by
   `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
   `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
-  `muse-spark-1.3/1.2-contributor-free` at 97). The 49 best
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 51 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -210,9 +212,10 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 82 of the 87 models score lower in
+* **Japanese costs almost every model.** 83 of the 89 models score lower in
   Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
-  `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon` and `glm-5.4` tie.
+  `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon`, `glm-5.4` and
+  `thinkingmachines/inkling-2-small` tie.
   The largest English-to-Japanese gaps are the 18 points of
   `cohere/north-mini-code:free`, then `poolside/laguna-s-2.1:free`'s 16 and
   `poolside/laguna-xs-2.1:free`'s 15.
@@ -248,6 +251,8 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   (26.4B total, 3.4B active MoE that loops its middle layers), in Strata's
   SQ-20 quantization, the largest of its three (about 19 GB). It scores
   89/82, the lowest of the three Strata rows.
+  `openrouter:thinkingmachines/inkling-2-small`, Inkling 2 Small served
+  through OpenRouter, scores 94/94.
 * **`openrouter:stealth/space-bunny-alpha` is the pre-release of
   `openrouter:minimax/minimax-m3.1-flash:free`.** The release scores 89/81
   against the alpha's 88/80, 1 point higher in both languages, within the

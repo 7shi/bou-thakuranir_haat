@@ -133,6 +133,8 @@ ceiling-openrouter_minimax_minimax-m3_free-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_minimax_minimax-m3_free-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_minimax_minimax-m4-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_minimax_minimax-m4-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_moonshotai_kimi-k2.5-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_moonshotai_kimi-k2.5-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_nvidia_nemotron-3-super-120b-a12b_free-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_nvidia_nemotron-3-super-120b-a12b_free-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_nvidia_nemotron-3-ultra-550b-a55b_free-en.tsv	jev-1.14.0	choice@19579e23
@@ -157,6 +159,8 @@ ceiling-openrouter_tencent_hy4-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_tencent_hy4-flash-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_tencent_hy4-flash-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_tencent_hy4-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_thinkingmachines_inkling-2-small-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_thinkingmachines_inkling-2-small-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_xiaomi_mimo-v2.6-pro-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_xiaomi_mimo-v2.6-pro-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_xingchen-agi_xing4.0-29b-a4b_free-en.tsv	jev-1.14.0	choice@19579e23

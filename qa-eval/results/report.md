@@ -86,6 +86,7 @@ as "_").
 | `openrouter_minimax_minimax-m3.1-flash_free` | ceiling | 89 (39/11/0) | 81 (31/19/0) |
 | `openrouter_minimax_minimax-m3_free` | ceiling | 96 (46/4/0) | 91 (41/9/0) |
 | `openrouter_minimax_minimax-m4` | ceiling | 94 (44/6/0) | 95 (45/5/0) |
+| `openrouter_moonshotai_kimi-k2.5` | ceiling | 93 (43/7/0) | 91 (41/9/0) |
 | `openrouter_nvidia_nemotron-3-super-120b-a12b_free` | ceiling | 86 (36/14/0) | 85 (35/15/0) |
 | `openrouter_nvidia_nemotron-3-ultra-550b-a55b_free` | ceiling | 94 (44/6/0) | 91 (41/9/0) |
 | `openrouter_nvidia_nemotron-3.5-lightning_free` | ceiling | 85 (35/15/0) | 77 (29/19/2) |
@@ -98,6 +99,7 @@ as "_").
 | `openrouter_stealth_space-bunny-alpha` | ceiling | 88 (38/12/0) | 80 (30/20/0) |
 | `openrouter_tencent_hy4` | ceiling | 97 (47/3/0) | 95 (45/5/0) |
 | `openrouter_tencent_hy4-flash` | ceiling | 92 (42/8/0) | 90 (41/8/1) |
+| `openrouter_thinkingmachines_inkling-2-small` | ceiling | 94 (44/6/0) | 94 (44/6/0) |
 | `openrouter_xiaomi_mimo-v2.6-pro` | ceiling | 96 (46/4/0) | 89 (40/9/1) |
 | `openrouter_xingchen-agi_xing4.0-29b-a4b_free` | ceiling | 80 (32/16/2) | 68 (23/22/5) |
 | `sarashina_sarashina3-mini` | ceiling | 76 (26/24/0) | 70 (25/20/5) |
@@ -185,6 +187,7 @@ language). A question absent from every column of a row was graded
 | `openrouter_minimax_minimax-m3.1-flash_free` | ceiling | 30, 31, 32, 34, 35, 37, 40, 42, 46, 47, 50 | — | 3, 5, 26, 27, 29, 30, 34, 35, 36, 37, 38, 39, 41, 42, 43, 44, 46, 47, 48 | — |
 | `openrouter_minimax_minimax-m3_free` | ceiling | 28, 37, 47, 48 | — | 26, 27, 31, 32, 34, 37, 42, 46, 50 | — |
 | `openrouter_minimax_minimax-m4` | ceiling | 22, 27, 28, 30, 33, 34 | — | 23, 31, 35, 46, 49 | — |
+| `openrouter_moonshotai_kimi-k2.5` | ceiling | 26, 30, 34, 35, 37, 46, 50 | — | 23, 27, 28, 29, 31, 34, 37, 46, 47 | — |
 | `openrouter_nvidia_nemotron-3-super-120b-a12b_free` | ceiling | 6, 26, 27, 28, 30, 31, 34, 36, 37, 40, 42, 46, 49, 50 | — | 18, 27, 29, 30, 31, 33, 34, 35, 36, 37, 40, 46, 47, 48, 49 | — |
 | `openrouter_nvidia_nemotron-3-ultra-550b-a55b_free` | ceiling | 29, 31, 32, 34, 42, 46 | — | 26, 29, 34, 36, 37, 40, 43, 44, 46 | — |
 | `openrouter_nvidia_nemotron-3.5-lightning_free` | ceiling | 6, 28, 29, 30, 31, 32, 34, 35, 36, 37, 41, 42, 46, 49, 50 | — | 6, 18, 26, 27, 28, 31, 32, 33, 34, 35, 36, 37, 38, 40, 43, 46, 47, 48, 50 | 29, 45 |
@@ -197,6 +200,7 @@ language). A question absent from every column of a row was graded
 | `openrouter_stealth_space-bunny-alpha` | ceiling | 6, 28, 30, 31, 32, 34, 35, 37, 41, 42, 45, 46 | — | 5, 26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 42, 43, 44, 46, 47, 50 | — |
 | `openrouter_tencent_hy4` | ceiling | 33, 35, 42 | — | 23, 30, 32, 34, 41 | — |
 | `openrouter_tencent_hy4-flash` | ceiling | 6, 26, 28, 34, 35, 37, 40, 46 | — | 34, 35, 36, 37, 40, 41, 46, 47 | 29 |
+| `openrouter_thinkingmachines_inkling-2-small` | ceiling | 31, 32, 34, 35, 38, 48 | — | 23, 32, 35, 36, 42, 49 | — |
 | `openrouter_xiaomi_mimo-v2.6-pro` | ceiling | 26, 32, 37, 46 | — | 23, 26, 28, 32, 34, 35, 37, 46, 50 | 29 |
 | `openrouter_xingchen-agi_xing4.0-29b-a4b_free` | ceiling | 26, 28, 29, 30, 31, 32, 33, 34, 37, 38, 40, 43, 45, 46, 47, 50 | 36, 42 | 3, 6, 18, 26, 27, 29, 31, 33, 35, 36, 37, 38, 39, 41, 42, 43, 44, 45, 47, 48, 49, 50 | 28, 30, 32, 34, 46 |
 | `sarashina_sarashina3-mini` | ceiling | 22, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 50 | — | 7, 26, 27, 31, 33, 34, 35, 36, 37, 38, 39, 40, 43, 44, 45, 46, 47, 48, 49, 50 | 2, 22, 28, 29, 42 |
