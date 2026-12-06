@@ -177,6 +177,10 @@ ceiling-strata_inkling-2-mini-sq-20-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-strata_inkling-2-mini-sq-20-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-strata_ornith-1.5-35b-a3b-q4_k_m-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-strata_ornith-1.5-35b-a3b-q4_k_m-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_qwen4-35b-a3b-compact-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_qwen4-35b-a3b-compact-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_qwen4-35b-a3b-compact_loop-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-strata_qwen4-35b-a3b-compact_loop-ja.tsv	jev-1.14.0	choice@19579e23
 hybrid8-ollama_qwen3.8-en.tsv	jev-1.14.0	choice@19579e23
 hybrid8-ollama_qwen3.8-ja.tsv	jev-1.14.0	choice@19579e23
 hybrid8-openrouter_stealth_ox-alpha-en.tsv	jev-1.14.0	choice@19579e23

@@ -139,6 +139,8 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `strata:Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S` | 96 (46/4/0) | 95 (45/5/0) |
 | `strata:ornith-1.5-35b-a3b-q4_k_m` | 92 (42/8/0) | 88 (38/12/0) |
 | `strata:inkling-2-mini-sq-20` | 89 (39/11/0) | 82 (33/16/1) |
+| `strata:qwen4-35b-a3b-compact` | 96 (46/4/0) | 91 (42/7/1) |
+| `strata:qwen4-35b-a3b-compact_loop` | 94 (45/4/1) | 89 (39/11/0) |
 | `openai:gpt-6-astra` | 94 (44/6/0) | 92 (42/8/0) |
 | `openai:gpt-6.1-sol` | 96 (46/4/0) | 89 (39/11/0) |
 | `openai:gpt-6-sol` | 96 (46/4/0) | 92 (42/8/0) |
@@ -203,7 +205,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `baidu/ernie-5.5-flash-preview:free`, followed by
   `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
   `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
-  `muse-spark-1.3/1.2-contributor-free` at 97). The 52 best
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 54 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -213,7 +215,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 84 of the 90 models score lower in
+* **Japanese costs almost every model.** 86 of the 92 models score lower in
   Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
   `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon`, `glm-5.4` and
   `thinkingmachines/inkling-2-small` tie.
@@ -254,6 +256,9 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   89/82, the lowest of the three Strata rows.
   `openrouter:thinkingmachines/inkling-2-small`, Inkling 2 Small served
   through OpenRouter, scores 94/94.
+* **`strata:qwen4-35b-a3b-compact_loop` is `strata:qwen4-35b-a3b-compact`
+  modified to pass through its middle (core) layers twice per token.** It scores
+  94/89 against the base's 96/91, 2 points lower in both languages.
 * **`openrouter:stealth/space-bunny-alpha` is the pre-release of
   `openrouter:minimax/minimax-m3.1-flash:free`.** The release scores 89/81
   against the alpha's 88/80, 1 point higher in both languages, within the
