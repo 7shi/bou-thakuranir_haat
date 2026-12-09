@@ -139,6 +139,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `strata:Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S` | 96 (46/4/0) | 95 (45/5/0) |
 | `strata:ornith-1.5-35b-a3b-q4_k_m` | 92 (42/8/0) | 88 (38/12/0) |
 | `strata:inkling-2-mini-sq-20` | 89 (39/11/0) | 82 (33/16/1) |
+| `strata:ling-3.2-air-sq-96` | 84 (34/16/0) | 81 (31/19/0) |
 | `strata:qwen4-35b-a3b-compact` | 96 (46/4/0) | 91 (42/7/1) |
 | `strata:qwen4-35b-a3b-compact_loop` | 94 (45/4/1) | 89 (39/11/0) |
 | `openai:gpt-6-astra` | 94 (44/6/0) | 92 (42/8/0) |
@@ -215,7 +216,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 86 of the 92 models score lower in
+* **Japanese costs almost every model.** 87 of the 93 models score lower in
   Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
   `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon`, `glm-5.4` and
   `thinkingmachines/inkling-2-small` tie.
@@ -253,7 +254,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
 * **`strata:inkling-2-mini-sq-20` is Thinking Machines' Inkling 2 Mini**
   (26.4B total, 3.4B active MoE that loops its middle layers), in Strata's
   SQ-20 quantization, the largest of its three (about 19 GB). It scores
-  89/82, the lowest of the three Strata rows.
+  89/82.
   `openrouter:thinkingmachines/inkling-2-small`, Inkling 2 Small served
   through OpenRouter, scores 94/94.
 * **`strata:qwen4-35b-a3b-compact_loop` is `strata:qwen4-35b-a3b-compact`
