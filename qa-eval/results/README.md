@@ -176,6 +176,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `openrouter:deepseek/deepseek-v4.1-flash` | 94 (44/6/0) | 87 (38/11/1) |
 | `openrouter:deepseek/deepseek-v4.1-flash-1017` | 93 (44/5/1) | 89 (39/11/0) |
 | `openrouter:inclusionai/ling-3.0-flash-fin:free` | 89 (39/11/0) | 82 (32/18/0) |
+| `openrouter:meta/muse-ember-1.1:free` | 97 (47/3/0) | 96 (46/4/0) |
 | `openrouter:nvidia/nemotron-3-ultra-550b-a55b:free` | 94 (44/6/0) | 91 (41/9/0) |
 | `openrouter:nvidia/nemotron-3-super-120b-a12b:free` | 86 (36/14/0) | 85 (35/15/0) |
 | `openrouter:nvidia/nemotron-3.5-super-vl:free` | 95 (45/5/0) | 93 (43/7/0) |
@@ -206,7 +207,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `baidu/ernie-5.5-flash-preview:free`, followed by
   `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
   `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
-  `muse-spark-1.3/1.2-contributor-free` at 97). The 54 best
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 55 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -216,7 +217,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 87 of the 93 models score lower in
+* **Japanese costs almost every model.** 88 of the 94 models score lower in
   Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
   `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon`, `glm-5.4` and
   `thinkingmachines/inkling-2-small` tie.
