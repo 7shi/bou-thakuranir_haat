@@ -132,7 +132,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `ollama:qwen3.5:9b` | 78 (30/18/2) | 72 (25/22/3) |
 | `ollama:qwen3.5:4b` | 71 (23/25/2) | 64 (21/22/7) |
 | `ollama:ornith-1.5:122b` | 95 (45/5/0) | 92 (42/8/0) |
-| `ollama:flint` | 82 (32/18/0) | 73 (27/19/4) |
+| `ollama:flint` (39.8B-A2.5B) | 82 (32/18/0) | 73 (27/19/4) |
 | `llama.cpp:Ternary-Bonsai-2-27B-PTQ1_0` | 91 (41/9/0) | 88 (38/12/0) |
 | `llama.cpp:Underdog-Saluki-27B-1.0-IQ2-mix` | 90 (40/10/0) | 83 (33/17/0) |
 | `llama.cpp:MAI-Code-1.1-Flash-Q2-XS` | 89 (39/11/0) | 80 (30/20/0) |
@@ -182,6 +182,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `openrouter:nvidia/nemotron-3.5-super-vl:free` | 95 (45/5/0) | 93 (43/7/0) |
 | `openrouter:nvidia/nemotron-3.5-lightning:free` | 85 (35/15/0) | 77 (29/19/2) |
 | `openrouter:reflection/beam-1.0-501b-a23b` | 96 (46/4/0) | 89 (40/9/1) |
+| `openrouter:recursive/flint-v1.1:free` | 87 (37/13/0) | 75 (29/17/4) |
 | `openrouter:amazon/ergo-1.0` | 96 (46/4/0) | 95 (45/5/0) |
 | `openrouter:baidu/ernie-5.5-flash-preview:free` | 99 (49/1/0) | 94 (44/6/0) |
 | `openrouter:tencent/hy4` | 97 (47/3/0) | 95 (45/5/0) |
@@ -217,7 +218,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 88 of the 94 models score lower in
+* **Japanese costs almost every model.** 89 of the 95 models score lower in
   Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
   `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon`, `glm-5.4` and
   `thinkingmachines/inkling-2-small` tie.
@@ -261,6 +262,10 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
 * **`strata:qwen4-35b-a3b-compact_loop` is `strata:qwen4-35b-a3b-compact`
   modified to pass through its middle (core) layers twice per token.** It scores
   94/89 against the base's 96/91, 2 points lower in both languages.
+* **`openrouter:recursive/flint-v1.1:free` is Recursive's Flint 1.1, the
+  successor to `ollama:flint` (Flint 1.0).** Both are 39.8B-total,
+  2.5B-active MoE models built for coding agents. It scores 87/75 against
+  1.0's 82/73, 5 points higher in English and 2 in Japanese.
 * **`openrouter:stealth/space-bunny-alpha` is the pre-release of
   `openrouter:minimax/minimax-m3.1-flash:free`.** The release scores 89/81
   against the alpha's 88/80, 1 point higher in both languages, within the

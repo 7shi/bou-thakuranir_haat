@@ -95,6 +95,7 @@ as "_").
 | `openrouter_nvidia_nemotron-3.5-super-vl_free` | ceiling | 95 (45/5/0) | 93 (43/7/0) |
 | `openrouter_poolside_laguna-s-2.1_free` | ceiling | 80 (31/18/1) | 64 (21/22/7) |
 | `openrouter_poolside_laguna-xs-2.1_free` | ceiling | 79 (30/19/1) | 64 (21/22/7) |
+| `openrouter_recursive_flint-v1.1_free` | ceiling | 87 (37/13/0) | 75 (29/17/4) |
 | `openrouter_reflection_beam-1.0-501b-a23b` | ceiling | 96 (46/4/0) | 89 (40/9/1) |
 | `openrouter_stealth_crouton-alpha` | ceiling | 94 (44/6/0) | 89 (39/11/0) |
 | `openrouter_stealth_ox-alpha` | ceiling | 98 (48/2/0) | 96 (46/4/0) |
@@ -201,6 +202,7 @@ language). A question absent from every column of a row was graded
 | `openrouter_nvidia_nemotron-3.5-super-vl_free` | ceiling | 31, 32, 34, 46, 50 | — | 27, 30, 32, 34, 35, 37, 46 | — |
 | `openrouter_poolside_laguna-s-2.1_free` | ceiling | 26, 27, 28, 29, 32, 33, 34, 36, 37, 38, 39, 40, 43, 44, 46, 47, 48, 50 | 45 | 4, 18, 26, 27, 28, 29, 30, 31, 32, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 49, 50 | 2, 8, 12, 22, 34, 35, 42 |
 | `openrouter_poolside_laguna-xs-2.1_free` | ceiling | 26, 28, 29, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 46, 47, 48 | 30 | 6, 7, 22, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 40, 41, 42, 43, 46, 47, 48, 49, 50 | 12, 25, 26, 27, 34, 39, 44 |
+| `openrouter_recursive_flint-v1.1_free` | ceiling | 6, 27, 28, 30, 31, 32, 33, 34, 36, 37, 42, 46, 48 | — | 26, 30, 31, 32, 34, 36, 37, 39, 40, 42, 43, 44, 46, 47, 48, 49, 50 | 7, 27, 29, 35 |
 | `openrouter_reflection_beam-1.0-501b-a23b` | ceiling | 34, 36, 46, 50 | — | 27, 30, 34, 36, 40, 42, 43, 46, 48 | 29 |
 | `openrouter_stealth_crouton-alpha` | ceiling | 31, 34, 36, 37, 39, 50 | — | 27, 28, 29, 32, 34, 37, 41, 43, 46, 48, 50 | — |
 | `openrouter_stealth_ox-alpha` | ceiling | 32, 37 | — | 32, 34, 35, 42 | — |
