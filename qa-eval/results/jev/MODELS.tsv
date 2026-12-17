@@ -139,6 +139,10 @@ ceiling-openrouter_minimax_minimax-m3_free-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_minimax_minimax-m3_free-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_minimax_minimax-m4-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_minimax_minimax-m4-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_mistralai_mistral-5-flash-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_mistralai_mistral-5-flash-ja.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_mistralai_mistral-5-nano-en.tsv	jev-1.14.0	choice@19579e23
+ceiling-openrouter_mistralai_mistral-5-nano-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_moonshotai_kimi-k2.5-en.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_moonshotai_kimi-k2.5-ja.tsv	jev-1.14.0	choice@19579e23
 ceiling-openrouter_nvidia_nemotron-3-super-120b-a12b_free-en.tsv	jev-1.14.0	choice@19579e23

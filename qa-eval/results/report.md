@@ -89,6 +89,8 @@ as "_").
 | `openrouter_minimax_minimax-m3.1-flash_free` | ceiling | 89 (39/11/0) | 81 (31/19/0) |
 | `openrouter_minimax_minimax-m3_free` | ceiling | 96 (46/4/0) | 91 (41/9/0) |
 | `openrouter_minimax_minimax-m4` | ceiling | 94 (44/6/0) | 95 (45/5/0) |
+| `openrouter_mistralai_mistral-5-flash` | ceiling | 96 (46/4/0) | 89 (40/9/1) |
+| `openrouter_mistralai_mistral-5-nano` | ceiling | 86 (37/12/1) | 86 (37/12/1) |
 | `openrouter_moonshotai_kimi-k2.5` | ceiling | 93 (43/7/0) | 91 (41/9/0) |
 | `openrouter_nvidia_nemotron-3-super-120b-a12b_free` | ceiling | 86 (36/14/0) | 85 (35/15/0) |
 | `openrouter_nvidia_nemotron-3-ultra-550b-a55b_free` | ceiling | 94 (44/6/0) | 91 (41/9/0) |
@@ -197,6 +199,8 @@ language). A question absent from every column of a row was graded
 | `openrouter_minimax_minimax-m3.1-flash_free` | ceiling | 30, 31, 32, 34, 35, 37, 40, 42, 46, 47, 50 | — | 3, 5, 26, 27, 29, 30, 34, 35, 36, 37, 38, 39, 41, 42, 43, 44, 46, 47, 48 | — |
 | `openrouter_minimax_minimax-m3_free` | ceiling | 28, 37, 47, 48 | — | 26, 27, 31, 32, 34, 37, 42, 46, 50 | — |
 | `openrouter_minimax_minimax-m4` | ceiling | 22, 27, 28, 30, 33, 34 | — | 23, 31, 35, 46, 49 | — |
+| `openrouter_mistralai_mistral-5-flash` | ceiling | 28, 34, 35, 46 | — | 23, 32, 34, 35, 37, 42, 46, 47, 50 | 29 |
+| `openrouter_mistralai_mistral-5-nano` | ceiling | 22, 28, 30, 32, 33, 34, 35, 38, 43, 47, 48, 50 | 17 | 26, 30, 31, 32, 33, 34, 35, 37, 41, 42, 46, 50 | 7 |
 | `openrouter_moonshotai_kimi-k2.5` | ceiling | 26, 30, 34, 35, 37, 46, 50 | — | 23, 27, 28, 29, 31, 34, 37, 46, 47 | — |
 | `openrouter_nvidia_nemotron-3-super-120b-a12b_free` | ceiling | 6, 26, 27, 28, 30, 31, 34, 36, 37, 40, 42, 46, 49, 50 | — | 18, 27, 29, 30, 31, 33, 34, 35, 36, 37, 40, 46, 47, 48, 49 | — |
 | `openrouter_nvidia_nemotron-3-ultra-550b-a55b_free` | ceiling | 29, 31, 32, 34, 42, 46 | — | 26, 29, 34, 36, 37, 40, 43, 44, 46 | — |
