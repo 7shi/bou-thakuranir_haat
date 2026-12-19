@@ -113,6 +113,7 @@ roughly by performance (not a strict mechanical sort on any single column).
 | `copilot:mai-code-2-flash` | 92 (42/8/0) | 83 (34/15/1) |
 | `copilot:mai-code-1.1-flash` | 89 (39/11/0) | 81 (32/17/1) |
 | `google:gemini-4-argon` | 96 (46/4/0) | 91 (41/9/0) |
+| `google:gemini-4-helium` | 95 (45/5/0) | 92 (42/8/0) |
 | `google:gemini-4-hydrogen` | 94 (44/6/0) | 91 (41/9/0) |
 | `google:gemini-4-carbon` | 93 (43/7/0) | 91 (41/9/0) |
 | `google:gemini-4-neon` | 93 (43/7/0) | 93 (43/7/0) |
@@ -212,7 +213,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   `baidu/ernie-5.5-flash-preview:free`, followed by
   `glm-5.3`, `muse-spark-1.2-contributor-free`, `stealth/ox-alpha` and
   `grok-4.7` at 98) and 99 in Japanese (`glm-5.4`, followed by
-  `muse-spark-1.3/1.2-contributor-free` at 97). The 58 best
+  `muse-spark-1.3/1.2-contributor-free` at 97). The 59 best
   English models lie within 93–99, and one
   question moves a score by 1 point (correct ↔ partial) or 2 (correct ↔
   incorrect), so neighbours there differ by one or two questions, within the
@@ -222,7 +223,7 @@ used for every other row — see [opencode/README.md](../opencode/README.md).)
   even with the gold chapters
   supplied. Almost every loss is a partial on a multi-chapter `cross` question
   (26–50): the answer covers some of the gold's elements and misses others.
-* **Japanese costs almost every model.** 91 of the 99 models score lower in
+* **Japanese costs almost every model.** 92 of the 100 models score lower in
   Japanese; only `sarashina3-nano` (4 points), `gemini-3.8-flash` and
   `minimax/minimax-m4` (1 point each) score higher, and `gemini-4-neon`, `glm-5.4`,
   `thinkingmachines/inkling-2-small`, `mistralai/mistral-5-nano` and

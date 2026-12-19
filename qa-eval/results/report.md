@@ -39,6 +39,7 @@ as "_").
 | `google_gemini-3.8-flash` | ceiling | 91 (42/7/1) | 92 (43/6/1) |
 | `google_gemini-4-argon` | ceiling | 96 (46/4/0) | 91 (41/9/0) |
 | `google_gemini-4-carbon` | ceiling | 93 (43/7/0) | 91 (41/9/0) |
+| `google_gemini-4-helium` | ceiling | 95 (45/5/0) | 92 (42/8/0) |
 | `google_gemini-4-hydrogen` | ceiling | 94 (44/6/0) | 91 (41/9/0) |
 | `google_gemini-4-neon` | ceiling | 93 (43/7/0) | 93 (43/7/0) |
 | `google_gemma-4-26b-a4b-it` | ceiling | 86 (37/12/1) | 85 (36/13/1) |
@@ -150,6 +151,7 @@ language). A question absent from every column of a row was graded
 | `google_gemini-3.8-flash` | ceiling | 29, 31, 32, 34, 35, 37, 46 | 17 | 31, 32, 37, 46, 47, 48 | 29 |
 | `google_gemini-4-argon` | ceiling | 3, 30, 34, 46 | — | 23, 29, 30, 31, 34, 35, 43, 46, 48 | — |
 | `google_gemini-4-carbon` | ceiling | 3, 6, 30, 34, 35, 46, 49 | — | 18, 23, 29, 31, 34, 40, 46, 47, 48 | — |
+| `google_gemini-4-helium` | ceiling | 3, 6, 17, 37, 49 | — | 23, 29, 30, 34, 35, 37, 42, 46 | — |
 | `google_gemini-4-hydrogen` | ceiling | 3, 6, 34, 37, 40, 49 | — | 23, 29, 34, 35, 37, 41, 42, 46, 48 | — |
 | `google_gemini-4-neon` | ceiling | 3, 17, 34, 35, 40, 46, 49 | — | 34, 35, 37, 40, 42, 46, 48 | — |
 | `google_gemma-4-26b-a4b-it` | ceiling | 27, 29, 31, 32, 34, 37, 39, 41, 42, 46, 47, 50 | 17 | 27, 32, 34, 35, 36, 37, 40, 43, 44, 46, 47, 48, 50 | 29 |
