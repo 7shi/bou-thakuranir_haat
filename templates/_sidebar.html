@@ -3,7 +3,7 @@
 
     <section class="sidebar-section">
         <h2>Chapters</h2>
-        <ul class="link-row chapter-row">
+        <ul class="chapter-row">
             {% for chapter in sidebar_chapters %}
             <li><a href="{{ base }}{{ chapter.href }}" title="{{ chapter.title_summary }}"{% if current_chapter is defined and current_chapter == chapter.number %} class="active"{% endif %}>{{ chapter.number }}</a></li>
             {% endfor %}
