@@ -140,7 +140,7 @@ test: check-args
 	cd $(ROOT) && uv run answer_hybrid.py -l $(LANG) -m $(MODEL) \
 		--retrieval $(REFERENCE) -i <(head -n 1 ../questions-$(LANG).jsonl) -o /dev/null
 
-# Opt-in: Jev grading. Scans every answer file here (*-<LANG>.jsonl), skips the
+# Opt-in: Jev grading. Scans every answer file here (*-<LANG>.jsonl), silently skips the
 # ones that already have a jev/<stem>.tsv with as many rows as the answer file
 # (its header line means a complete file has one line more; a shorter one means
 # a prior run was interrupted, so it's resumed). LANG comes from the filename's
@@ -157,7 +157,7 @@ judge:
 			t="jev/$${f%.jsonl}.tsv"; \
 			if [ -e "$$t" ]; then \
 				n=$$(wc -l < "$$f"); jn=$$(( $$(wc -l < "$$t") - 1 )); \
-				[ "$$jn" -ge "$$n" ] && { echo "skip $$f ($$t exists, $$jn/$$n rows)"; continue; }; \
+				[ "$$jn" -ge "$$n" ] && continue; \
 				echo "resume $$f ($$t incomplete, $$jn/$$n rows)"; \
 			fi; \
 			files="$$files results/$$f"; \
