@@ -16,7 +16,8 @@
 #
 # Usage:
 #   make hybrid8 MODEL=... LANG={en,ja}   # answer 50 questions -> hybrid8-<MODEL>-<LANG>.jsonl
-#   make ceiling MODEL=... LANG={en,ja}   # answer 50 questions -> ceiling-<MODEL>-<LANG>.jsonl
+#   make ceiling MODEL=... [LANG={en,ja}] # answer 50 questions -> ceiling-<MODEL>-<LANG>.jsonl
+#                                         # (both languages, en then ja, if LANG is omitted)
 #   make test    MODEL=... LANG={en,ja}   # answer question 1 only, both methods, no file output
 #   make judge                            # opt-in: grade every ungraded answer file with Jev → jev/*.tsv
 #   make report                           # aggregate jev/*.tsv → report.md + MODELS.svg
@@ -27,12 +28,13 @@
 # (see ../models/README.md).
 #
 #   MODEL     — llm7shi model string of the answerer (e.g. google:gemini-4-31b-it)
-#   LANG      — en | ja
+#   LANG      — en | ja (optional for ceiling: omitted runs both)
 #   NO_THINK  — ceiling only: set to 1 to disable the model's thinking channel
 #               (Ollama think=False) — for small models whose CoT can run away
 #               and never terminate
 #
 # Example:
+#   make ceiling MODEL=google:gemini-4-31b-it
 #   make ceiling MODEL=google:gemini-4-31b-it LANG=ja
 #   make ceiling MODEL=ollama:gemma4:12b-it-qat LANG=ja NO_THINK=1
 
@@ -70,21 +72,32 @@ SAFE_MODEL := $(subst /,_,$(subst :,_,$(MODEL)))
 # trails so it can be read off the filename with a plain suffix split — MODEL is
 # the only field that may itself contain "-".
 HYBRID_ANSWER := hybrid$(K)-$(SAFE_MODEL)-$(LANG).jsonl
-CEILING_ANSWER := ceiling-$(SAFE_MODEL)-$(LANG).jsonl
+# Prefix only: the ceiling recipe appends -<LANG>.jsonl for each language it runs.
+CEILING_ANSWER := ceiling-$(SAFE_MODEL)
+
+# Languages `make ceiling` runs: LANG if given, otherwise both. A LANG inherited
+# from the environment is normally the shell's locale (see check-args), so
+# anything but en/ja there counts as omitted; on the command line it is kept, so
+# that a typo is rejected instead of silently running both.
+ifeq ($(origin LANG),command line)
+CEILING_LANGS := $(or $(LANG),en ja)
+else
+CEILING_LANGS := $(or $(filter en ja,$(LANG)),en ja)
+endif
 
 .PHONY: help check-args hybrid8 ceiling test judge report
 .DEFAULT_GOAL := help
 
 help:
 	@echo "Usage: make hybrid8 MODEL=... LANG={en,ja}"
-	@echo "       make ceiling MODEL=... LANG={en,ja} [NO_THINK=1]"
+	@echo "       make ceiling MODEL=... [LANG={en,ja}] [NO_THINK=1]"
 	@echo "       make test MODEL=... LANG={en,ja}"
 	@echo "       make judge"
 	@echo "       make report"
 
-# Shared guard for the answering targets, which all need MODEL and LANG. The
-# usage line names the goal actually invoked, so the message stays accurate for
-# whichever target pulled this in.
+# Shared guard for the targets that need both MODEL and LANG (ceiling, where LANG
+# is optional, has its own). The usage line names the goal actually invoked, so
+# the message stays accurate for whichever target pulled this in.
 #
 # LANG must be checked against {en,ja} specifically, not just non-empty: make
 # imports environment variables as make variables, and `LANG ?=` above does not
@@ -103,9 +116,17 @@ hybrid8: check-args
 
 # Perfect-retrieval ceiling: the gold chapters fed verbatim as context. No
 # index needed — there is no retrieval step at all.
-ceiling: check-args
-	cd $(ROOT) && uv run answer_ceiling.py -l $(LANG) -m $(MODEL) -o results/$(CEILING_ANSWER) \
-		$(if $(NO_THINK),--no-think,)
+# Languages run one after the other, stopping at the first failure.
+ceiling:
+	@if [ -z "$(MODEL)" ] || [ -n "$(filter-out en ja,$(CEILING_LANGS))" ]; then \
+		echo "Usage: make ceiling MODEL=... [LANG={en,ja}] [NO_THINK=1]"; \
+		exit 2; \
+	fi
+	@for lang in $(CEILING_LANGS); do \
+		echo "ceiling LANG=$$lang: $(CEILING_ANSWER)-$$lang.jsonl"; \
+		(cd $(ROOT) && uv run answer_ceiling.py -l $$lang -m $(MODEL) \
+			-o results/$(CEILING_ANSWER)-$$lang.jsonl $(if $(NO_THINK),--no-think,)) || exit $$?; \
+	done
 
 # Quick smoke test for backend/model trouble (e.g. the ROCm prompt-ordering
 # issue in the README) — runs question 1 only, under both methods, with no

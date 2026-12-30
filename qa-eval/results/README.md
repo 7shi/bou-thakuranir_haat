@@ -59,7 +59,7 @@ line):
 
 ```
 make hybrid8 MODEL=... LANG={en,ja}   # answer 50 questions → hybrid8-<MODEL>-<LANG>.jsonl
-make ceiling MODEL=... LANG={en,ja}   # answer 50 questions → ceiling-<MODEL>-<LANG>.jsonl
+make ceiling MODEL=... [LANG={en,ja}] # answer 50 questions → ceiling-<MODEL>-<LANG>.jsonl (both languages if LANG is omitted)
 make test    MODEL=... LANG={en,ja}   # answer question 1 only, both methods, no file output
 make judge                            # opt-in: grade every ungraded answer file with Jev → jev/*.tsv
 make report                           # aggregate jev/*.tsv → report.md + MODELS.svg
